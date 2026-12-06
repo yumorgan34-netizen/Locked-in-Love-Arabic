@@ -22,6 +22,7 @@
 - [التثبيت](#التثبيت)
 - [إذا لم تعمل اللعبة بعد التثبيت](#إذا-لم-تعمل-اللعبة-بعد-التثبيت)
 - [التحقق من الحزمة](#التحقق-من-الحزمة)
+- [لقطات من اللعبة](#لقطات-من-اللعبة)
 - [الإزالة والاستعادة](#الإزالة-والاستعادة)
 - [أسئلة شائعة](#أسئلة-شائعة)
 - [حدود التعريب](#حدود-التعريب)
@@ -113,6 +114,25 @@ certutil -hashfile LockedInLoveArabicPatch.exe SHA256
 ```text
 5a32576caf724f66cd578f213dc14374f2369f2b43f77f19e3919988eadc4608
 ```
+
+## لقطات من اللعبة
+
+الصور من داخل اللعبة بعد التعريب. اضغط على أي صورة لعرضها بالحجم الكامل.
+
+<table>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/01-main-menu.webp"><img src="docs/screenshots/01-main-menu.webp" width="420"></a><br><sub>القائمة الرئيسية</sub></td>
+<td align="center" width="50%"><a href="docs/screenshots/02-choices-street.webp"><img src="docs/screenshots/02-choices-street.webp" width="420"></a><br><sub>خيارات الحوار في الشارع</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/03-subtitles-cafe.webp"><img src="docs/screenshots/03-subtitles-cafe.webp" width="420"></a><br><sub>الترجمة الفرعية</sub></td>
+<td align="center" width="50%"><a href="docs/screenshots/04-office-choices.webp"><img src="docs/screenshots/04-office-choices.webp" width="420"></a><br><sub>خيارات الحوار في المكتب</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/05-document.webp"><img src="docs/screenshots/05-document.webp" width="420"></a><br><sub>ترجمة المستندات داخل اللعبة</sub></td>
+<td align="center" width="50%"></td>
+</tr>
+</table>
 
 ## الإزالة والاستعادة
 
