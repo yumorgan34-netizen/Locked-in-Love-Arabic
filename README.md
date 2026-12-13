@@ -8,7 +8,7 @@
 ![المنصة](https://img.shields.io/badge/platform-Windows-0b6fc2?style=flat-square)
 ![السعر](https://img.shields.io/badge/price-free-2ea44f?style=flat-square)
 
-[**⬇️ تحميل التعريب v1.1**](https://github.com/yumorgan34-netizen/Locked-in-Love-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/Locked-in-Love-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/Locked-in-Love-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
+[**⬇️ تحميل التعريب v1.3**](https://github.com/yumorgan34-netizen/Locked-in-Love-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/Locked-in-Love-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/Locked-in-Love-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
 
 </div>
 
@@ -40,8 +40,8 @@
 | **اللعبة** | Locked in Love: The Office |
 | **المعرّف على Steam** | [4507410](https://store.steampowered.com/app/4507410) |
 | **المنصة** | Steam · Windows |
-| **الإصدار** | v1.1 — 2026-12-06 |
-| **حجم التعريب** | 88 م.ب |
+| **الإصدار** | v1.3 — 2026-12-13 |
+| **حجم التعريب** | 89.1 م.ب |
 | **صيغة التوزيع** | حزمة ZIP — ملفات ترجمة فقط |
 
 ## ما الذي يشمله
@@ -96,13 +96,13 @@
 قد يصل التحميل ناقصًا إذا انقطع الاتصال. قارن البصمة قبل التشغيل:
 
 ```bat
-certutil -hashfile LockedInLove_TheOffice_Arabic_v1.1.zip SHA256
+certutil -hashfile LockedInLove_TheOffice_Arabic_v1.3.zip SHA256
 ```
 
 البصمة الصحيحة لهذا الإصدار:
 
 ```text
-d101102731d767e507a955eabf83f4d9ad9aac623b07c7d0ff8fa5d14bc3b51b
+2ba66236a4c5527953c9045d326ff4e9e120b83cbc17fe83d1fd43277f21d64e
 ```
 
 وللتحقق من المثبّت بعد فك الضغط:
@@ -165,6 +165,10 @@ certutil -hashfile LockedInLoveArabicPatch.exe SHA256
 
 ## سجل التغييرات
 
+### v1.3 — 2026-12-13
+
+- إعادة صياغة 1,728 سطرًا بمراجعة معنى جديدة، وتقصير 12 سطرًا تجاوز حد العرض. بناء جديد للحزمة والمثبّت.
+
 ### v1.1 — 2026-12-06
 
 - مراجعة معنى كاملة لكل سطر، وتصحيح 684 سطر ترجمة فرعية (منزاحة أو مكررة أو مغلوطة المعنى) و14 نص واجهة.
@@ -194,7 +198,7 @@ An Arabic localization for Locked in Love: The Office: 5,335 dialogue lines acro
 - **Install:** close the game, run `LockedInLoveArabicPatch.exe`, let it find your Steam library (or browse to the folder), press install, then pick Portuguese (Brasil) in the in-game language settings — that is the slot the Arabic text lives in.
 - **Uninstall:** run the same tool and press uninstall; it restores the verified original files. Save files are never touched.
 - **If the game stops working:** uninstall the patch first, then verify the game files in Steam. Do not delete the game folder.
-- **Integrity:** `certutil -hashfile LockedInLove_TheOffice_Arabic_v1.1.zip SHA256` should give `d101102731d767e507a955eabf83f4d9ad9aac623b07c7d0ff8fa5d14bc3b51b`.
+- **Integrity:** `certutil -hashfile LockedInLove_TheOffice_Arabic_v1.3.zip SHA256` should give `2ba66236a4c5527953c9045d326ff4e9e120b83cbc17fe83d1fd43277f21d64e`.
 
 Download the latest pack from [Releases](https://github.com/yumorgan34-netizen/Locked-in-Love-Arabic/releases).
 This pack contains translation files only — no game assets. The game and its assets belong to their owners.
